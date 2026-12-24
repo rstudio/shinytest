@@ -54,10 +54,6 @@ ShinyDriver <- R6Class(
         shinyOptions = shinyOptions, renderArgs = renderArgs, options = options)
     },
 
-    #' @description Stop app and clean up logs.
-    finalize = function()
-      sd_finalize(self, private),
-
     #' @description
     #' Stop the app, the terminate external R process that runs the app and
     #' the phantomjs instance.
@@ -503,7 +499,9 @@ ShinyDriver <- R6Class(
     {
       sd_getTestSnapshotUrl(self, private, input, output, export,
         format)
-    }
+    },
+    finalize = function()
+      sd_finalize(self, private)
   )
 )
 
