@@ -13,7 +13,6 @@ with a live app.
 \subsection{Public methods}{
 \itemize{
 \item \href{#method-ShinyDriver-new}{\code{ShinyDriver$new()}}
-\item \href{#method-ShinyDriver-finalize}{\code{ShinyDriver$finalize()}}
 \item \href{#method-ShinyDriver-stop}{\code{ShinyDriver$stop()}}
 \item \href{#method-ShinyDriver-getValue}{\code{ShinyDriver$getValue()}}
 \item \href{#method-ShinyDriver-setValue}{\code{ShinyDriver$setValue()}}
@@ -112,16 +111,7 @@ process.}
 \if{html}{\out{</div>}}
 }
 }
-\if{html}{\out{<hr>}}
-\if{html}{\out{<a id="method-ShinyDriver-finalize"></a>}}
-\if{latex}{\out{\hypertarget{method-ShinyDriver-finalize}{}}}
-\subsection{Method \code{finalize()}}{
-Stop app and clean up logs.
-\subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{ShinyDriver$finalize()}\if{html}{\out{</div>}}
-}
 
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-ShinyDriver-stop"></a>}}
 \if{latex}{\out{\hypertarget{method-ShinyDriver-stop}{}}}
