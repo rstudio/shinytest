@@ -112,7 +112,6 @@ process.}
 }
 }
 
-}
 \if{html}{\out{<hr>}}
 \if{html}{\out{<a id="method-ShinyDriver-stop"></a>}}
 \if{latex}{\out{\hypertarget{method-ShinyDriver-stop}{}}}
